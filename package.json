@@ -1,0 +1,15 @@
+{
+    "name": "fruits-mvc",
+    "version": "1.0.0",
+    "description": "MVC CRUD for Fruits",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "body-parser": "^1.20.5",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.1",
+        "mysql2": "^3.22.2"
+    }
+}

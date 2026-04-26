@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fruits</title>
+</head>
+<body>
+    <h1>Fruits List</h1>
+    <div id="fruits"></div>
+
+    <script>
+        fetch('http://localhost:3000/api/fruits')
+            .then(res => res.json())
+            .then(data => {
+                const fruitsDiv = document.getElementById('fruits');
+                fruitsDiv.innerHTML = data.data.map(fruit => 
+                    `<p>${fruit.name} - ${fruit.color} - $${fruit.price}</p>`
+                ).join('');
+            });
+    </script>
+</body>
+</html>
